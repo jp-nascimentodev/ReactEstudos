@@ -1,0 +1,31 @@
+#home{
+    width: 50%;
+    margin: 0 auto;
+    padding-top: 2em;
+}
+
+.photo img{
+    width: 90%;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    box-shadow: 1px 1px 10px;
+}
+
+.photo{
+    margin-top: 1em;
+}
+#home .btn{
+    display: block;
+    margin: 0.2em 0.2em 0;
+    max-width: 80px;
+}
+
+.no-photos{
+    text-align: center;
+    margin-top: 1em;
+}
+
+.no-photos a {
+    color: #0094f6;
+
+}

@@ -1,0 +1,17 @@
+.card{
+    background-color: rgb(136, 136, 136);
+    width: 300px;
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border: solid 5px;
+    border-radius: 20px;
+    
+}
+
+.card p {
+    color: #413da0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
